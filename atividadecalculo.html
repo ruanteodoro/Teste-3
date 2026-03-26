@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cálculo Trabalhista</title>
+    <link rel="stylesheet" href="AtividadeCalculo.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>CÁLCULO TRABALHISTA</h1>
+
+        <label>Valor da Hora:</label>
+        <input type="number" id="valorHora">
+
+        <label>Quantidade de Horas:</label>
+        <input type="number" id="horas">
+
+        <label>Vale Transporte (S/N):</label>
+        <input type="text" id="vale">
+
+        <label>Outras Deduções:</label>
+        <input type="number" id="outras" value="0">
+
+        <button onclick="calcular()">Calcular</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="AtividadeCalculo.js"></script>
+</body>
+</html>
